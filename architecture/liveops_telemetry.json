@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "gameTitle": "Throne of Sands (عرش الرمال)",
+  "monetizationPhilosophy": "non-predatory, configurable, transparent odds, earnable VIP via daily play",
+  "liveOpsEvents": [
+    {
+      "eventId": "ev_oasis_harvest_week",
+      "nameAr": "موسم خيرات الواحة",
+      "schedule": "weekly_thu_to_sun",
+      "objective": "gather_resources",
+      "tiers": [
+        { "threshold": 5000, "reward": { "gold": 120, "speed_30s": 2 } },
+        { "threshold": 20000, "reward": { "gold": 350, "speed_2m": 2, "teleport_scroll": 1 } }
+      ]
+    },
+    {
+      "eventId": "ev_throne_war_season",
+      "nameAr": "حرب العرش الأسطوري",
+      "schedule": "biweekly_weekend",
+      "objective": "alliance_rally_points",
+      "allianceReward": { "exclusiveBanner": "lapis_lion", "dailyGiftBonusPct": 20 }
+    }
+  ],
+  "vipConfig": {
+    "maxLevel": 10,
+    "earnableFreePointsPerDay": 75,
+    "freeFinishSecondsByTier": [10, 18, 28, 40, 55, 75, 100, 130, 160, 200],
+    "buildSpeedBonusPctByTier": [0, 5, 10, 14, 18, 22, 26, 30, 35, 42]
+  },
+  "valueBundles": [
+    {
+      "sku": "bundle_starter_architect",
+      "nameAr": "حزمة المعماري",
+      "priceUsd": 2.99,
+      "limitPerPlayer": 1,
+      "contents": { "gold": 600, "speed_2m": 5, "teleport_scroll": 1, "cosmeticSkin": "lapis_citadel_trim" }
+    },
+    {
+      "sku": "bundle_monthly_caravan",
+      "nameAr": "قافلة السلطان الشهرية",
+      "priceUsd": 4.99,
+      "durationDays": 30,
+      "dailyGrant": { "gold": 120, "vipPoints": 40, "speed_30s": 2 }
+    }
+  ],
+  "telemetrySchema": {
+    "requiredEnvelope": ["event_name", "player_id", "kingdom_id", "client_version", "occurred_at"],
+    "events": {
+      "building_upgrade_started": ["building_type", "from_level", "duration_sec", "queue_depth"],
+      "march_dispatched": ["purpose", "is_rally", "troop_count", "distance", "hero_id"],
+      "battle_resolved": ["target_type", "victory", "counter_multiplier", "wounded_ratio", "combat_seed"],
+      "city_teleported": ["from_chunk", "to_chunk", "item_sku"],
+      "bundle_purchased": ["sku", "price_usd", "idempotency_key", "store_platform"]
+    }
+  }
+}

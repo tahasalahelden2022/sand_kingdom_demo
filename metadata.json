@@ -1,0 +1,6 @@
+{
+  "name": "انتقام السلاطين",
+  "description": "لعبة استراتيجية عربية متكاملة لبناء القلعة وتدريب الجيوش وتطوير التقنيات وغزو خريطة المملكة بقيادة الأمراء والأبطال.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
